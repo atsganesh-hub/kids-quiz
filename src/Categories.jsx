@@ -2,13 +2,14 @@
 import { useState } from 'react'
 import Quiz from './Quiz'
 
-function Categories({ onBack }) {
+function Categories({ onBack, onHistory, userEmail }) {
   const [selectedCategory, setSelectedCategory] = useState('')
 
   if (selectedCategory) {
     return (
       <Quiz
         category={selectedCategory}
+        userEmail={userEmail}
         onBack={() => setSelectedCategory('')}
       />
     )
@@ -19,6 +20,13 @@ function Categories({ onBack }) {
 
       <button onClick={onBack}>
         ⬅ Back to Home
+      </button>
+
+      <button
+        onClick={onHistory}
+        style={{ marginLeft: '10px' }}
+      >
+        📊 My Quiz History
       </button>
 
       <h1>Choose Your Quiz Category 🎯</h1>

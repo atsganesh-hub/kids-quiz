@@ -1,0 +1,68 @@
+
+.track-container {
+  min-height: 100vh;
+  padding: 40px 20px;
+  text-align: center;
+  background: linear-gradient(135deg, #e0f2fe, #fce7f3);
+}
+
+.track-container h1 {
+  color: #333;
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.track-container > p {
+  color: #555;
+  margin-bottom: 30px;
+}
+
+.history-list {
+  max-width: 700px;
+  margin: auto;
+  display: grid;
+  gap: 18px;
+}
+
+.history-card {
+  background: white;
+  padding: 22px;
+  border-radius: 15px;
+  text-align: left;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.history-card h2 {
+  color: #6c4de6;
+  margin-bottom: 12px;
+}
+
+.history-card p {
+  color: #444;
+  margin: 9px 0;
+  font-size: 16px;
+}
+
+.no-history {
+  background: white;
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 35px;
+  border-radius: 15px;
+}
+
+.back-btn {
+  margin-top: 30px;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  background: #6c4de6;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.back-btn:hover {
+  background: #5035bd;
+}
+
