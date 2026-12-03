@@ -140,7 +140,22 @@ function App() {
 
           </main>
 
-          <footer>Made with ❤️ for Kids</footer>
+          <footer>
+            Made with ❤️ for Kids
+
+            <div className="instagram-section">
+              <a
+                href="https://www.instagram.com/its_me_tulasi._/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="insta-follow"
+              >
+                📸 Follow Me on Instagram
+              </a>
+
+              <p>@its_me_tulasi._</p>
+            </div>
+          </footer>
 
         </div>
       )}

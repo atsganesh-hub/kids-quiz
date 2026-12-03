@@ -731,3 +731,27 @@ footer {
     font-size: 60px;
   }
 }
+
+.insta-follow {
+  display: inline-block;
+  background: linear-gradient(
+    45deg,
+    #feda75,
+    #fa7e1e,
+    #d62976,
+    #962fbf,
+    #4f5bd5
+  );
+  color: white;
+  padding: 12px 22px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+  margin: 15px;
+  transition: 0.3s;
+}
+
+.insta-follow:hover {
+  transform: scale(1.08);
+  opacity: 0.9;
+}
